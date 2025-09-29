@@ -1,0 +1,9 @@
+body {
+    background-image: url('https://img.freepik.com/free-photo/medicine-blue-background-flat-lay_23-2149341573.jpg?t=st=1743072900~exp=1743076500~hmac=6610216c1f39800e45457e70ec1d9940d52926f7a6144c2e83f4a419860e1f71&w=1060');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: rgba(236, 234, 234, 0);
+    background-blend-mode: multiply;
+}
